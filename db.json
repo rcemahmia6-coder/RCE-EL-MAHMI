@@ -1,0 +1,6868 @@
+[
+  {
+    "year": "2019",
+    "month": "09",
+    "key": "2019-09",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": false,
+        "resident": ""
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": false,
+        "resident": ""
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": false,
+        "resident": ""
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 21,
+        "desc": "RIO سائل للتنظيف"
+      },
+      {
+        "amount": 12,
+        "desc": "كراطة"
+      },
+      {
+        "amount": 12,
+        "desc": "2 X عصي"
+      },
+      {
+        "amount": 6,
+        "desc": "جفاف"
+      },
+      {
+        "amount": 26.5,
+        "desc": "فاتورة الكهرباء  \"شهر 08\""
+      }
+    ],
+    "total_income": 400,
+    "total_expense": 77.5,
+    "balance_prev": 0,
+    "balance_end": 322.5,
+    "paid_count": 8,
+    "active_apts": 8
+  },
+  {
+    "year": "2019",
+    "month": "10",
+    "key": "2019-10",
+    "no_collection": true,
+    "apartments": {
+      "1": {
+        "paid": false,
+        "resident": ""
+      },
+      "2": {
+        "paid": false,
+        "resident": ""
+      },
+      "3": {
+        "paid": false,
+        "resident": ""
+      },
+      "4": {
+        "paid": false,
+        "resident": ""
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": false,
+        "resident": ""
+      },
+      "7": {
+        "paid": false,
+        "resident": ""
+      },
+      "8": {
+        "paid": false,
+        "resident": ""
+      },
+      "9": {
+        "paid": false,
+        "resident": ""
+      },
+      "10": {
+        "paid": false,
+        "resident": ""
+      },
+      "11": {
+        "paid": false,
+        "resident": ""
+      },
+      "12": {
+        "paid": false,
+        "resident": ""
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 5,
+        "desc": "مصباح"
+      },
+      {
+        "amount": 40,
+        "desc": "أجرة المنظفة  20/10/2019"
+      },
+      {
+        "amount": 40,
+        "desc": "أجرة المنظفة  27/10/2019"
+      },
+      {
+        "amount": 31,
+        "desc": "فاتورة الكهرباء   \"شهر 09\""
+      }
+    ],
+    "total_income": 0,
+    "total_expense": 116,
+    "balance_prev": 322.5,
+    "balance_end": 206.5,
+    "paid_count": 0,
+    "active_apts": 0
+  },
+  {
+    "year": "2019",
+    "month": "11",
+    "key": "2019-11",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": false,
+        "resident": ""
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": false,
+        "resident": ""
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": false,
+        "resident": ""
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 79,
+        "desc": "Tapis entrée"
+      },
+      {
+        "amount": 32,
+        "desc": "فاتورة الكهرباء   \"شهر 10\""
+      },
+      {
+        "amount": 160,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 400,
+    "total_expense": 271,
+    "balance_prev": 206.5,
+    "balance_end": 335.5,
+    "paid_count": 8,
+    "active_apts": 8
+  },
+  {
+    "year": "2019",
+    "month": "12",
+    "key": "2019-12",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": false,
+        "resident": ""
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": false,
+        "resident": ""
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": ""
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 68,
+        "desc": "أدوات وسلك النشير"
+      },
+      {
+        "amount": 31,
+        "desc": "فاتورة الكهرباء   \"شهر 11\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة (5حصص)"
+      },
+      {
+        "amount": 5,
+        "desc": "مصباح"
+      }
+    ],
+    "total_income": 400,
+    "total_expense": 304,
+    "balance_prev": 335.5,
+    "balance_end": 481.5,
+    "paid_count": 8,
+    "active_apts": 8
+  },
+  {
+    "year": "2020",
+    "month": "01",
+    "key": "2020-01",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": false,
+        "resident": ""
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": false,
+        "resident": ""
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 32,
+        "desc": "فاتورة الكهرباء \"شهر 12\""
+      },
+      {
+        "amount": 180,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 450,
+    "total_expense": 212,
+    "balance_prev": 481.5,
+    "balance_end": 719.5,
+    "paid_count": 9,
+    "active_apts": 9
+  },
+  {
+    "year": "2020",
+    "month": "02",
+    "key": "2020-02",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": false,
+        "resident": ""
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": false,
+        "resident": ""
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 29,
+        "desc": "فاتورة الكهرباء \"شهر 01\""
+      },
+      {
+        "amount": 180,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 21,
+        "desc": "سائل التنظيف RIO"
+      },
+      {
+        "amount": 5,
+        "desc": "سلة المهملات"
+      },
+      {
+        "amount": 5,
+        "desc": "جفاف"
+      }
+    ],
+    "total_income": 450,
+    "total_expense": 240,
+    "balance_prev": 719.5,
+    "balance_end": 929.5,
+    "paid_count": 9,
+    "active_apts": 9
+  },
+  {
+    "year": "2020",
+    "month": "03",
+    "key": "2020-03",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": false,
+        "resident": ""
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 33,
+        "desc": "فاتورة الكهرباء \"شهر 02\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 5,
+        "desc": "مصباح"
+      },
+      {
+        "amount": 60,
+        "desc": "حاملة الورق A4"
+      }
+    ],
+    "total_income": 500,
+    "total_expense": 303,
+    "balance_prev": 929.5,
+    "balance_end": 1326.5,
+    "paid_count": 10,
+    "active_apts": 10
+  },
+  {
+    "year": "2020",
+    "month": "04",
+    "key": "2020-04",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد  حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 33,
+        "desc": "فاتورة الكهرباء \"شهر 03\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 550,
+    "total_expense": 233,
+    "balance_prev": 1326.5,
+    "balance_end": 1643.5,
+    "paid_count": 11,
+    "active_apts": 11
+  },
+  {
+    "year": "2020",
+    "month": "05",
+    "key": "2020-05",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 27.5,
+        "desc": "فاتورة الكهرباء \"شهر 04\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 21,
+        "desc": "سائل التنظيف RIO"
+      },
+      {
+        "amount": 17,
+        "desc": "شطابة بالعصا"
+      }
+    ],
+    "total_income": 550,
+    "total_expense": 265.5,
+    "balance_prev": 1643.5,
+    "balance_end": 1928,
+    "paid_count": 11,
+    "active_apts": 11
+  },
+  {
+    "year": "2020",
+    "month": "06",
+    "key": "2020-06",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 32,
+        "desc": "فاتورة الكهرباء \"شهر 05\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 324,
+        "desc": "مواد الصباغة"
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة الصباغ (عن يوم ونصف)"
+      },
+      {
+        "amount": 200,
+        "desc": "إصلاح الكهرباء"
+      }
+    ],
+    "total_income": 550,
+    "total_expense": 956,
+    "balance_prev": 1928,
+    "balance_end": 1522,
+    "paid_count": 11,
+    "active_apts": 11
+  },
+  {
+    "year": "2020",
+    "month": "07",
+    "key": "2020-07",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 31,
+        "desc": "فاتورة الكهرباء \"شهر 06\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 550,
+    "total_expense": 231,
+    "balance_prev": 1522,
+    "balance_end": 1841,
+    "paid_count": 11,
+    "active_apts": 11
+  },
+  {
+    "year": "2020",
+    "month": "08",
+    "key": "2020-08",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 30,
+        "desc": "فاتورة الكهرباء \"شهر 07\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 13,
+        "desc": "جافيل 5 لتر"
+      },
+      {
+        "amount": 21,
+        "desc": "سائل التنظيف RIO"
+      }
+    ],
+    "total_income": 550,
+    "total_expense": 264,
+    "balance_prev": 1841,
+    "balance_end": 2127,
+    "paid_count": 11,
+    "active_apts": 11
+  },
+  {
+    "year": "2020",
+    "month": "09",
+    "key": "2020-09",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 30,
+        "desc": "فاتورة الكهرباء \"شهر 08\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 10,
+        "desc": "مصباح LED"
+      }
+    ],
+    "total_income": 550,
+    "total_expense": 240,
+    "balance_prev": 2127,
+    "balance_end": 2437,
+    "paid_count": 11,
+    "active_apts": 11
+  },
+  {
+    "year": "2020",
+    "month": "10",
+    "key": "2020-10",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 31,
+        "desc": "فاتورة الكهرباء \"شهر 09\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 75,
+        "desc": "LED 04مصابيح"
+      },
+      {
+        "amount": 100,
+        "desc": "إصلاح كهرباء الكراج"
+      }
+    ],
+    "total_income": 550,
+    "total_expense": 406,
+    "balance_prev": 2437,
+    "balance_end": 2581,
+    "paid_count": 11,
+    "active_apts": 11
+  },
+  {
+    "year": "2020",
+    "month": "11",
+    "key": "2020-11",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 32,
+        "desc": "فاتورة الكهرباء \"شهر 10\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 340,
+        "desc": "مزهرية كبيرة بورد اصطناعي"
+      },
+      {
+        "amount": 20,
+        "desc": "سائل التنظيف RIO"
+      }
+    ],
+    "total_income": 550,
+    "total_expense": 592,
+    "balance_prev": 2581,
+    "balance_end": 2539,
+    "paid_count": 11,
+    "active_apts": 11
+  },
+  {
+    "year": "2020",
+    "month": "12",
+    "key": "2020-12",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 32,
+        "desc": "فاتورة الكهرباء \"شهر 11\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 534,
+        "desc": "مزهرية كبيرة بشجرة اصطناعية"
+      }
+    ],
+    "total_income": 550,
+    "total_expense": 766,
+    "balance_prev": 2539,
+    "balance_end": 2323,
+    "paid_count": 11,
+    "active_apts": 11
+  },
+  {
+    "year": "2021",
+    "month": "01",
+    "key": "2021-01",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد  حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": ""
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 34,
+        "desc": "فاتورة الكهرباء \"شهر 12\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 7,
+        "desc": "نصف كيلو تيد"
+      },
+      {
+        "amount": 28,
+        "desc": "عزافة بعصى طويلة"
+      },
+      {
+        "amount": 12.5,
+        "desc": "سائل تنظيف الزجاج"
+      }
+    ],
+    "total_income": 550,
+    "total_expense": 281.5,
+    "balance_prev": 2323,
+    "balance_end": 2591.5,
+    "paid_count": 11,
+    "active_apts": 11
+  },
+  {
+    "year": "2021",
+    "month": "02",
+    "key": "2021-02",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد  حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 34,
+        "desc": "فاتورة الكهرباء \"شهر 01\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 21,
+        "desc": "سائل التنظيف RIO"
+      },
+      {
+        "amount": 5,
+        "desc": "جفاف"
+      },
+      {
+        "amount": 315,
+        "desc": "ferme porte  \"Marque :ASSA ABLOY \""
+      },
+      {
+        "amount": 60,
+        "desc": "Tableaux décoratifs"
+      },
+      {
+        "amount": 5,
+        "desc": "Adhésifs pour tableaux"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 640,
+    "balance_prev": 2591.5,
+    "balance_end": 2551.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2021",
+    "month": "03",
+    "key": "2021-03",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد  حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 32,
+        "desc": "فاتورة الكهرباء \"شهر 02\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 10,
+        "desc": "مصباح  LED"
+      },
+      {
+        "amount": 60,
+        "desc": "صباغة حديد سلالم العمارة"
+      },
+      {
+        "amount": 10,
+        "desc": "كراطة صغيرة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 312,
+    "balance_prev": 2551.5,
+    "balance_end": 2839.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2021",
+    "month": "04",
+    "key": "2021-04",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد  حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 34,
+        "desc": "فاتورة الكهرباء \"شهر 03\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 90,
+        "desc": "03 Tableaux"
+      },
+      {
+        "amount": 10,
+        "desc": "Crochets adhésif"
+      },
+      {
+        "amount": 117,
+        "desc": "3 pots de fleurs (étages)"
+      },
+      {
+        "amount": 5,
+        "desc": "جفاف"
+      },
+      {
+        "amount": 80,
+        "desc": "علبة الرسائل"
+      },
+      {
+        "amount": 214,
+        "desc": "ورود اصطناعية وأحجار الزينة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 750,
+    "balance_prev": 2839.5,
+    "balance_end": 2689.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2021",
+    "month": "05",
+    "key": "2021-05",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 32,
+        "desc": "فاتورة الكهرباء \"شهر 04\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 26,
+        "desc": "02 مصباح LED"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 258,
+    "balance_prev": 2689.5,
+    "balance_end": 3031.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2021",
+    "month": "06",
+    "key": "2021-06",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 32,
+        "desc": "فاتورة الكهرباء \"شهر 05\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 60,
+        "desc": "قفل باب الكراج"
+      },
+      {
+        "amount": 20,
+        "desc": "ساروتين إضافيين"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 362,
+    "balance_prev": 3031.5,
+    "balance_end": 3269.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2021",
+    "month": "07",
+    "key": "2021-07",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 34,
+        "desc": "فاتورة الكهرباء \"شهر 06\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 150,
+        "desc": "إصلاح l'interphone"
+      },
+      {
+        "amount": 14,
+        "desc": "كراطة كبيرة"
+      },
+      {
+        "amount": 8,
+        "desc": "جفاف"
+      },
+      {
+        "amount": 80,
+        "desc": "سطل صباغة 5 كيلو"
+      },
+      {
+        "amount": 4,
+        "desc": "شيتة صغيرة للصباغة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 490,
+    "balance_prev": 3269.5,
+    "balance_end": 3379.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2021",
+    "month": "08",
+    "key": "2021-08",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 33,
+        "desc": "فاتورة الكهرباء \"شهر 07\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 194,
+        "desc": "إحداث صنبور الماء خاص بالعمارة"
+      },
+      {
+        "amount": 190,
+        "desc": "خرطوم الماء(25 متر) وروبيني"
+      },
+      {
+        "amount": 20,
+        "desc": "سائل التنظيف"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 637,
+    "balance_prev": 3379.5,
+    "balance_end": 3342.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2021",
+    "month": "09",
+    "key": "2021-09",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 30,
+        "desc": "فاتورة الكهرباء \"شهر 08\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 40,
+        "desc": "منظف ومعطر الورود"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 270,
+    "balance_prev": 3342.5,
+    "balance_end": 3672.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2021",
+    "month": "10",
+    "key": "2021-10",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 32,
+        "desc": "فاتورة الكهرباء \"شهر 09\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 96.5,
+        "desc": "مزهرية بورود بلاستيكية"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 328.5,
+    "balance_prev": 3672.5,
+    "balance_end": 3944,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2021",
+    "month": "11",
+    "key": "2021-11",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 32,
+        "desc": "فاتورة الكهرباء \"شهر 10\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 232,
+    "balance_prev": 3944,
+    "balance_end": 4312,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2021",
+    "month": "12",
+    "key": "2021-12",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 33,
+        "desc": "فاتورة الكهرباء \"شهر 11\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 233,
+    "balance_prev": 4312,
+    "balance_end": 4679,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2022",
+    "month": "01",
+    "key": "2022-01",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد  حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 33,
+        "desc": "فاتورة الكهرباء \"شهر 12\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 233,
+    "balance_prev": 4679,
+    "balance_end": 5046,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2022",
+    "month": "02",
+    "key": "2022-02",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد  حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 37.5,
+        "desc": "فاتورة الكهرباء \"شهر 01\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 237.5,
+    "balance_prev": 5046,
+    "balance_end": 5408.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2022",
+    "month": "03",
+    "key": "2022-03",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد  حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 33.5,
+        "desc": "فاتورة الكهرباء \"شهر 02\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 28,
+        "desc": "مصباحين LED"
+      },
+      {
+        "amount": 20,
+        "desc": "سائل التنظيف"
+      },
+      {
+        "amount": 10.5,
+        "desc": "تيد 1 kg"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 292,
+    "balance_prev": 5408.5,
+    "balance_end": 5716.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2022",
+    "month": "04",
+    "key": "2022-04",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد  حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 34,
+        "desc": "فاتورة الكهرباء \"شهر 03\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 200,
+        "desc": "2ثريات لمدخل العمارة"
+      },
+      {
+        "amount": 22,
+        "desc": "لوحة فنية صغيرة"
+      },
+      {
+        "amount": 300,
+        "desc": "Ferme porte"
+      },
+      {
+        "amount": 120,
+        "desc": "أجرة تركيب الثريات و Ferme porte"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 876,
+    "balance_prev": 5716.5,
+    "balance_end": 5440.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2022",
+    "month": "05",
+    "key": "2022-05",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 37,
+        "desc": "فاتورة الكهرباء \"شهر 04\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 160,
+        "desc": "2ثريات لسطح العمارة"
+      },
+      {
+        "amount": 28,
+        "desc": "مصباحين للثريات"
+      },
+      {
+        "amount": 28,
+        "desc": "مصباحين احتياط"
+      },
+      {
+        "amount": 120,
+        "desc": "قفل باب العمارة + إخراج 11 مفتاح"
+      },
+      {
+        "amount": 40,
+        "desc": "أجرة تركيب الثريات"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 613,
+    "balance_prev": 5440.5,
+    "balance_end": 5427.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2022",
+    "month": "06",
+    "key": "2022-06",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 33.5,
+        "desc": "فاتورة الكهرباء \"شهر 05\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 233.5,
+    "balance_prev": 5427.5,
+    "balance_end": 5794,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2022",
+    "month": "07",
+    "key": "2022-07",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 34.5,
+        "desc": "فاتورة الكهرباء \"شهر 06\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 234.5,
+    "balance_prev": 5794,
+    "balance_end": 6159.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2022",
+    "month": "08",
+    "key": "2022-08",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 33.5,
+        "desc": "فاتورة الكهرباء \"شهر 07\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 10.5,
+        "desc": "جافيل 2,5  لتر"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 244,
+    "balance_prev": 6159.5,
+    "balance_end": 6515.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2022",
+    "month": "09",
+    "key": "2022-09",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 35.5,
+        "desc": "فاتورة الكهرباء \"شهر 08\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 20,
+        "desc": "سائل التنظيف 5L"
+      },
+      {
+        "amount": 139,
+        "desc": "تغيير علب كهرباء السلالم (أجرة المعلم + المواد)"
+      },
+      {
+        "amount": 280,
+        "desc": "الزليج + سلعة البناء"
+      },
+      {
+        "amount": 300,
+        "desc": "أجرة المعلم للبناء والتزليج"
+      },
+      {
+        "amount": 170,
+        "desc": "ألومنيوم"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 1144.5,
+    "balance_prev": 6515.5,
+    "balance_end": 5971,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2022",
+    "month": "10",
+    "key": "2022-10",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 34.5,
+        "desc": "فاتورة الكهرباء \"شهر 09\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 100,
+        "desc": "أجرة الصباغ"
+      },
+      {
+        "amount": 12,
+        "desc": "ملون الصباغة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 346.5,
+    "balance_prev": 5971,
+    "balance_end": 6224.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2022",
+    "month": "11",
+    "key": "2022-11",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 36,
+        "desc": "فاتورة الكهرباء \"شهر 10\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 6,
+        "desc": "جفاف"
+      },
+      {
+        "amount": 10,
+        "desc": "كراطة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 302,
+    "balance_prev": 6224.5,
+    "balance_end": 6522.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2022",
+    "month": "12",
+    "key": "2022-12",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 32,
+        "desc": "فاتورة الكهرباء \"شهر 11\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 232,
+    "balance_prev": 6522.5,
+    "balance_end": 6890.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2023",
+    "month": "01",
+    "key": "2023-01",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد  حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 34.5,
+        "desc": "فاتورة الكهرباء \"شهر 12\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 60,
+        "desc": "إصلاح الأنترفون"
+      },
+      {
+        "amount": 15,
+        "desc": "سطل الماء"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 309.5,
+    "balance_prev": 6890.5,
+    "balance_end": 7181,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2023",
+    "month": "02",
+    "key": "2023-02",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد  حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 33.5,
+        "desc": "فاتورة الكهرباء \"شهر 01\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 233.5,
+    "balance_prev": 7181,
+    "balance_end": 7547.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2023",
+    "month": "03",
+    "key": "2023-03",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد  حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 33.5,
+        "desc": "فاتورة الكهرباء \"شهر 02\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 15,
+        "desc": "سطل الماء"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 248.5,
+    "balance_prev": 7547.5,
+    "balance_end": 7899,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2023",
+    "month": "04",
+    "key": "2023-04",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد  حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 34.5,
+        "desc": "فاتورة الكهرباء \"شهر 03\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 234.5,
+    "balance_prev": 7899,
+    "balance_end": 8264.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2023",
+    "month": "05",
+    "key": "2023-05",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 34.5,
+        "desc": "فاتورة الكهرباء \"شهر 04\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 8,
+        "desc": "جفاف"
+      },
+      {
+        "amount": 15,
+        "desc": "سطل ماء"
+      },
+      {
+        "amount": 8,
+        "desc": "تيد"
+      },
+      {
+        "amount": 5,
+        "desc": "فرشة صغيرة للتنظيف"
+      },
+      {
+        "amount": 11,
+        "desc": "2شيفون"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 281.5,
+    "balance_prev": 8264,
+    "balance_end": 8582.5,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2023",
+    "month": "06",
+    "key": "2023-06",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": ""
+      }
+    },
+    "expenses": [
+      {
+        "amount": 33.5,
+        "desc": "فاتورة الكهرباء \"شهر 05\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 233.5,
+    "balance_prev": 8582.5,
+    "balance_end": 8949,
+    "paid_count": 12,
+    "active_apts": 12
+  },
+  {
+    "year": "2023",
+    "month": "07",
+    "key": "2023-07",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 36,
+        "desc": "فاتورة الكهرباء \"شهر 06\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 80,
+        "desc": "إصلاح أنترفون العمارة"
+      }
+    ],
+    "total_income": 650,
+    "total_expense": 316,
+    "balance_prev": 8949,
+    "balance_end": 9283,
+    "paid_count": 13,
+    "active_apts": 13
+  },
+  {
+    "year": "2023",
+    "month": "08",
+    "key": "2023-08",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 31,
+        "desc": "فاتورة الكهرباء \"شهر 07\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 23,
+        "desc": "شطابة بالعصى"
+      },
+      {
+        "amount": 4.5,
+        "desc": "خاتم خرطوم الماء  2X"
+      }
+    ],
+    "total_income": 650,
+    "total_expense": 258.5,
+    "balance_prev": 9283,
+    "balance_end": 9674.5,
+    "paid_count": 13,
+    "active_apts": 13
+  },
+  {
+    "year": "2023",
+    "month": "09",
+    "key": "2023-09",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 32,
+        "desc": "فاتورة الكهرباء \"شهر 08\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 650,
+    "total_expense": 232,
+    "balance_prev": 9674.5,
+    "balance_end": 10092.5,
+    "paid_count": 13,
+    "active_apts": 13
+  },
+  {
+    "year": "2023",
+    "month": "10",
+    "key": "2023-10",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 38,
+        "desc": "فاتورة الكهرباء \"شهر 09\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 196.5,
+        "desc": "3 Pots de Fleurs"
+      },
+      {
+        "amount": 370,
+        "desc": "ورود اصطناعية  ولوازم تجهيز المزهريات"
+      }
+    ],
+    "total_income": 650,
+    "total_expense": 804.5,
+    "balance_prev": 10092.5,
+    "balance_end": 9938,
+    "paid_count": 13,
+    "active_apts": 13
+  },
+  {
+    "year": "2023",
+    "month": "11",
+    "key": "2023-11",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 38,
+        "desc": "فاتورة الكهرباء \"شهر 10\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 25,
+        "desc": "سائل التنظيف 5 لتر"
+      },
+      {
+        "amount": 35,
+        "desc": "حامل الورق شفاف  بباب العمارة"
+      },
+      {
+        "amount": 10,
+        "desc": "4 crochets Adhesif"
+      },
+      {
+        "amount": 160,
+        "desc": "4 Tableaux MARJANE \"Escalier\""
+      }
+    ],
+    "total_income": 650,
+    "total_expense": 468,
+    "balance_prev": 9938,
+    "balance_end": 10120,
+    "paid_count": 13,
+    "active_apts": 13
+  },
+  {
+    "year": "2023",
+    "month": "12",
+    "key": "2023-12",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 39,
+        "desc": "فاتورة الكهرباء \"شهر 11\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 80,
+        "desc": "Ferme Porte (الباب الخارجي)"
+      },
+      {
+        "amount": 70,
+        "desc": "أجرة تركيب Ferme Porte"
+      },
+      {
+        "amount": 76,
+        "desc": "2 Tableaux SOPROCOM \"Escalier\""
+      }
+    ],
+    "total_income": 650,
+    "total_expense": 465,
+    "balance_prev": 10120,
+    "balance_end": 10305,
+    "paid_count": 13,
+    "active_apts": 13
+  },
+  {
+    "year": "2024",
+    "month": "01",
+    "key": "2024-01",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 37,
+        "desc": "فاتورة الكهرباء \"شهر 12\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 60,
+        "desc": "إصلح كهرباء الطابق الأول"
+      }
+    ],
+    "total_income": 650,
+    "total_expense": 297,
+    "balance_prev": 10305,
+    "balance_end": 10658,
+    "paid_count": 13,
+    "active_apts": 13
+  },
+  {
+    "year": "2024",
+    "month": "02",
+    "key": "2024-02",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 38.5,
+        "desc": "فاتورة الكهرباء \"شهر 01\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 600,
+        "desc": "تغيير مقابس كهرباء السلالم"
+      },
+      {
+        "amount": 100,
+        "desc": "أجرة التركيب"
+      }
+    ],
+    "total_income": 650,
+    "total_expense": 938.5,
+    "balance_prev": 10658,
+    "balance_end": 10369.5,
+    "paid_count": 13,
+    "active_apts": 13
+  },
+  {
+    "year": "2024",
+    "month": "03",
+    "key": "2024-03",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 38.5,
+        "desc": "فاتورة الكهرباء \"شهر 02\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 200,
+        "desc": "سودور السلالم  وإصلاح"
+      },
+      {
+        "amount": 300,
+        "desc": "تركيب صفائح حديدية لبابي العمارة"
+      }
+    ],
+    "total_income": 650,
+    "total_expense": 738.5,
+    "balance_prev": 10369.5,
+    "balance_end": 10281,
+    "paid_count": 13,
+    "active_apts": 13
+  },
+  {
+    "year": "2024",
+    "month": "04",
+    "key": "2024-04",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 38.5,
+        "desc": "فاتورة الكهرباء \"شهر 03\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 490,
+        "desc": "أجرة الصباغ (3أيام) والمواد"
+      }
+    ],
+    "total_income": 650,
+    "total_expense": 728.5,
+    "balance_prev": 10281,
+    "balance_end": 10202.5,
+    "paid_count": 13,
+    "active_apts": 13
+  },
+  {
+    "year": "2024",
+    "month": "05",
+    "key": "2024-05",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 41,
+        "desc": "فاتورة الكهرباء \"شهر 04\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 70,
+        "desc": "قفل الباب المؤدي للكراج"
+      },
+      {
+        "amount": 20,
+        "desc": "5لتر جافيل"
+      },
+      {
+        "amount": 20,
+        "desc": "5لتر سانيكروا"
+      },
+      {
+        "amount": 8,
+        "desc": "نصف كيلو تيد"
+      }
+    ],
+    "total_income": 650,
+    "total_expense": 359,
+    "balance_prev": 10202.5,
+    "balance_end": 10493.5,
+    "paid_count": 13,
+    "active_apts": 13
+  },
+  {
+    "year": "2024",
+    "month": "06",
+    "key": "2024-06",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 39,
+        "desc": "فاتورة الكهرباء \"شهر 05\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 200,
+        "desc": "03 X علاقات لخروف العيد"
+      }
+    ],
+    "total_income": 650,
+    "total_expense": 439,
+    "balance_prev": 10493.5,
+    "balance_end": 10704.5,
+    "paid_count": 13,
+    "active_apts": 13
+  },
+  {
+    "year": "2024",
+    "month": "07",
+    "key": "2024-07",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 34.5,
+        "desc": "فاتورة الكهرباء \"شهر 06\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 20,
+        "desc": "شطابة بالعصى"
+      }
+    ],
+    "total_income": 650,
+    "total_expense": 254.5,
+    "balance_prev": 10704.5,
+    "balance_end": 11100,
+    "paid_count": 13,
+    "active_apts": 13
+  },
+  {
+    "year": "2024",
+    "month": "08",
+    "key": "2024-08",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": true,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 37.5,
+        "desc": "فاتورة الكهرباء \"شهر 07\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 650,
+    "total_expense": 237.5,
+    "balance_prev": 11100,
+    "balance_end": 11512.5,
+    "paid_count": 13,
+    "active_apts": 13
+  },
+  {
+    "year": "2024",
+    "month": "09",
+    "key": "2024-09",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 36,
+        "desc": "فاتورة الكهرباء \"شهر 08\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 236,
+    "balance_prev": 11512.5,
+    "balance_end": 11876.5,
+    "paid_count": 12,
+    "active_apts": 13
+  },
+  {
+    "year": "2024",
+    "month": "10",
+    "key": "2024-10",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 36.5,
+        "desc": "فاتورة الكهرباء \"شهر 09\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 236.5,
+    "balance_prev": 11926.5,
+    "balance_end": 12240,
+    "paid_count": 12,
+    "active_apts": 13
+  },
+  {
+    "year": "2024",
+    "month": "11",
+    "key": "2024-11",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 38.5,
+        "desc": "فاتورة الكهرباء \"شهر 10\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 12,
+        "desc": "2X جفاف"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 250.5,
+    "balance_prev": 12340,
+    "balance_end": 12589.5,
+    "paid_count": 12,
+    "active_apts": 13
+  },
+  {
+    "year": "2024",
+    "month": "12",
+    "key": "2024-12",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 39,
+        "desc": "فاتورة الكهرباء \"شهر 11\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 239,
+    "balance_prev": 12739.5,
+    "balance_end": 12950.5,
+    "paid_count": 12,
+    "active_apts": 13
+  },
+  {
+    "year": "2025",
+    "month": "01",
+    "key": "2025-01",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 38.5,
+        "desc": "فاتورة الكهرباء \"شهر 12\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 26,
+        "desc": "2 x مصباح LED"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 264.5,
+    "balance_prev": 13150.5,
+    "balance_end": 13286,
+    "paid_count": 12,
+    "active_apts": 13
+  },
+  {
+    "year": "2025",
+    "month": "02",
+    "key": "2025-02",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 38,
+        "desc": "فاتورة الكهرباء \"شهر 01\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 238,
+    "balance_prev": 13536,
+    "balance_end": 13648,
+    "paid_count": 12,
+    "active_apts": 13
+  },
+  {
+    "year": "2025",
+    "month": "03",
+    "key": "2025-03",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 39,
+        "desc": "فاتورة الكهرباء \"شهر 02\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 239,
+    "balance_prev": 13948,
+    "balance_end": 14009,
+    "paid_count": 12,
+    "active_apts": 13
+  },
+  {
+    "year": "2025",
+    "month": "04",
+    "key": "2025-04",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 39,
+        "desc": "فاتورة الكهرباء \"شهر 03\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 550,
+        "desc": "إصلاح الأنترفون"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 789,
+    "balance_prev": 14359,
+    "balance_end": 13820,
+    "paid_count": 12,
+    "active_apts": 13
+  },
+  {
+    "year": "2025",
+    "month": "05",
+    "key": "2025-05",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 40,
+        "desc": "فاتورة الكهرباء \"شهر 04\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 53,
+        "desc": "5L  جافيل"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 293,
+    "balance_prev": 14220,
+    "balance_end": 14127,
+    "paid_count": 12,
+    "active_apts": 13
+  },
+  {
+    "year": "2025",
+    "month": "06",
+    "key": "2025-06",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 40.5,
+        "desc": "فاتورة الكهرباء \"شهر 05\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 26,
+        "desc": "2 مصابيح  LED"
+      },
+      {
+        "amount": 1200,
+        "desc": "حديد باب السطح"
+      },
+      {
+        "amount": 200,
+        "desc": "Boite cablage internet"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 1666.5,
+    "balance_prev": 14577,
+    "balance_end": 13060.5,
+    "paid_count": 12,
+    "active_apts": 13
+  },
+  {
+    "year": "2025",
+    "month": "07",
+    "key": "2025-07",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 40,
+        "desc": "فاتورة الكهرباء \"شهر 06\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 250,
+        "desc": "إصلاح باب العمارة"
+      },
+      {
+        "amount": 35,
+        "desc": "إصلاح Ferme Porte"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 575,
+    "balance_prev": 13560.5,
+    "balance_end": 13085.5,
+    "paid_count": 12,
+    "active_apts": 13
+  },
+  {
+    "year": "2025",
+    "month": "08",
+    "key": "2025-08",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيد يحيى"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 41.5,
+        "desc": "فاتورة الكهرباء \"شهر 07\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 22,
+        "desc": "شطابة بالعصى"
+      },
+      {
+        "amount": 8,
+        "desc": "عصى كراطة"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 271.5,
+    "balance_prev": 13635.5,
+    "balance_end": 13414,
+    "paid_count": 12,
+    "active_apts": 13
+  },
+  {
+    "year": "2025",
+    "month": "09",
+    "key": "2025-09",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيدة حورية"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 58.5,
+        "desc": "فاتورة الكهرباء \"شهر 08\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 130,
+        "desc": "لوحة بمصباح للباب الرئيسي"
+      },
+      {
+        "amount": 100,
+        "desc": "لوحة الباب الخرجي للعمارة"
+      },
+      {
+        "amount": 200,
+        "desc": "Ferme porte x2"
+      },
+      {
+        "amount": 20,
+        "desc": "صباغة+رولو+شوفيات بالفيس"
+      },
+      {
+        "amount": 130,
+        "desc": "أحرة التركيب والصباغو وإصلاح"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 838.5,
+    "balance_prev": 14014,
+    "balance_end": 13175.5,
+    "paid_count": 12,
+    "active_apts": 13
+  },
+  {
+    "year": "2025",
+    "month": "10",
+    "key": "2025-10",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيدة حورية"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 61.5,
+        "desc": "فاتورة الكهرباء \"شهر 09\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 6500,
+        "desc": "تركيب نظام المراقبة"
+      },
+      {
+        "amount": 66,
+        "desc": "عزافة"
+      },
+      {
+        "amount": 61,
+        "desc": "منظف الورود  2x"
+      },
+      {
+        "amount": 39,
+        "desc": "3x مصابيح LED"
+      },
+      {
+        "amount": 106,
+        "desc": "3 Boites Rangement ménage"
+      },
+      {
+        "amount": 18,
+        "desc": "قفل باب السطح"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 7051.5,
+    "balance_prev": 13825.5,
+    "balance_end": 6724,
+    "paid_count": 12,
+    "active_apts": 13
+  },
+  {
+    "year": "2025",
+    "month": "11",
+    "key": "2025-11",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": true,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيدة حورية"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 64,
+        "desc": "فاتورة الكهرباء \"شهر 10\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 25,
+        "desc": "2 x جفاف من النوع الممتاز"
+      },
+      {
+        "amount": 30,
+        "desc": "4 x Support Balai"
+      },
+      {
+        "amount": 30,
+        "desc": "10كيلو كياص أبيض"
+      },
+      {
+        "amount": 45,
+        "desc": "3كيلو حجر أبيص"
+      },
+      {
+        "amount": 15,
+        "desc": "سطل ماء"
+      },
+      {
+        "amount": 12,
+        "desc": "2 x جفاف عادي"
+      },
+      {
+        "amount": 20,
+        "desc": "علاقة كبيرة"
+      },
+      {
+        "amount": 10.5,
+        "desc": "كيلو تيد"
+      }
+    ],
+    "total_income": 600,
+    "total_expense": 451.5,
+    "balance_prev": 7424,
+    "balance_end": 6872.5,
+    "paid_count": 12,
+    "active_apts": 13
+  },
+  {
+    "year": "2025",
+    "month": "12",
+    "key": "2025-12",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": true,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": true,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": true,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": true,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": true,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": true,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": true,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": false,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": true,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": true,
+        "resident": "السيدة حورية"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 60,
+        "desc": "فاتورة الكهرباء \"شهر 11\""
+      },
+      {
+        "amount": 200,
+        "desc": "أجرة المنظفة"
+      },
+      {
+        "amount": 686,
+        "desc": "14 x tapis kitea"
+      },
+      {
+        "amount": 70,
+        "desc": "Cache Plastic  Contrôle d'accès"
+      },
+      {
+        "amount": 210,
+        "desc": "50 Tags pour contrôle d'accès"
+      },
+      {
+        "amount": 170,
+        "desc": "مصباح بالطاقة الشمسية"
+      },
+      {
+        "amount": 371.5,
+        "desc": "علب خشبية + ورود"
+      },
+      {
+        "amount": 125,
+        "desc": "أجرة تركيب العلب والمصباح+اللوازم"
+      },
+      {
+        "amount": 1500,
+        "desc": "مرآة مدخل العمارة"
+      },
+      {
+        "amount": 1000,
+        "desc": "Contrôle d'accès + insta+ config"
+      },
+      {
+        "amount": 150,
+        "desc": "Poigné  + installation"
+      },
+      {
+        "amount": 350,
+        "desc": "Ferme Porte"
+      },
+      {
+        "amount": 492,
+        "desc": "مواد الصباغة + أجرة الصباغ"
+      },
+      {
+        "amount": 200,
+        "desc": "Boitier en Bois+ installation"
+      }
+    ],
+    "total_income": 550,
+    "total_expense": 5584.5,
+    "balance_prev": 7622.5,
+    "balance_end": 2438,
+    "paid_count": 11,
+    "active_apts": 13,
+    "advance_payments": [
+      {
+        "id": "1776767295941",
+        "apt": "10",
+        "months_paid": 12,
+        "amount": 600,
+        "note": "",
+        "date": "2026-04-21",
+        "applied_to": [
+          "2025-12_already"
+        ]
+      }
+    ],
+    "advance_total": 600
+  },
+  {
+    "year": "2026",
+    "month": "01",
+    "key": "2026-01",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": false,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": false,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": false,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": false,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": false,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": false,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": false,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": false,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": false,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": "السيدة حورية"
+      }
+    },
+    "expenses": [],
+    "total_income": 50,
+    "total_expense": 0,
+    "advance_total": 0,
+    "balance_prev": 2438,
+    "balance_end": 2488,
+    "paid_count": 1,
+    "active_apts": 13,
+    "advance_payments": [],
+    "auto_paid_from_credits": [
+      10
+    ]
+  },
+  {
+    "year": "2026",
+    "month": "02",
+    "key": "2026-02",
+    "no_collection": false,
+    "apartments": {
+      "1": {
+        "paid": false,
+        "resident": "السيد ادريس"
+      },
+      "2": {
+        "paid": false,
+        "resident": "السيد حسن"
+      },
+      "3": {
+        "paid": false,
+        "resident": "السيدة إلهام جابر"
+      },
+      "4": {
+        "paid": false,
+        "resident": "السيد الرميش"
+      },
+      "5": {
+        "paid": false,
+        "resident": "السيدة وصال"
+      },
+      "6": {
+        "paid": false,
+        "resident": "السيدة كاميليا"
+      },
+      "7": {
+        "paid": false,
+        "resident": "السيد الشيبي"
+      },
+      "8": {
+        "paid": false,
+        "resident": "السيدة أم كلثوم"
+      },
+      "9": {
+        "paid": true,
+        "resident": "السيدة ادريسية"
+      },
+      "10": {
+        "paid": true,
+        "resident": "السيد عزيز"
+      },
+      "11": {
+        "paid": false,
+        "resident": "السيد أمين"
+      },
+      "12": {
+        "paid": false,
+        "resident": "السيد لحسن"
+      },
+      "13": {
+        "paid": false,
+        "resident": ""
+      },
+      "14": {
+        "paid": false,
+        "resident": "السيدة حورية"
+      }
+    },
+    "expenses": [],
+    "total_income": 100,
+    "total_expense": 0,
+    "advance_total": 150,
+    "balance_prev": 2488,
+    "balance_end": 2738,
+    "paid_count": 1,
+    "active_apts": 13,
+    "advance_payments": [
+      {
+        "id": "1776767332947",
+        "apt": "9",
+        "months_paid": 3,
+        "amount": 150,
+        "note": "",
+        "date": "2026-04-21",
+        "applied_to": [
+          "2026-02"
+        ]
+      }
+    ],
+    "auto_paid_from_credits": [
+      10
+    ]
+  }
+]
