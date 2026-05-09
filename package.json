@@ -1,0 +1,9 @@
+{
+  "name": "immeuble-a6",
+  "version": "1.0.0",
+  "description": "تطبيق إدارة العمارة",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
